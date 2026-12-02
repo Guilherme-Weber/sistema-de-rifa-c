@@ -12,6 +12,24 @@
 
 Desenvolvido como trabalho acadêmico para o Projeto Integrador I do Centro Universitário UNIFACEAR (2020), o sistema oferece uma alternativa local e sem taxas de intermediação para rifas de baixo valor. Todo o programa está contido em [src/rifa.c](src/rifa.c) (1.461 linhas), compilado em um executável nativo de 30,5 KiB (`bin/rifa.exe`) com interface de console controlada pelas setas do teclado.
 
+<p align="center">
+  <img src="docs/images/tela-inicial.png" alt="Tela inicial do Sistema de Rifa em C exibindo seleção entre Administrador e Usuário" width="88%" />
+</p>
+
+<details>
+<summary><strong>Mais capturas de tela: cartela de 108 números, menu do administrador e menu do usuário</strong></summary>
+
+<p><strong>Cartela de 108 números (<code>telacomosnumeros</code>):</strong> grade 6 x 18 com navegação pelas setas e comandos de reserva (<code>1</code>), compra (<code>2</code>) e saída (<code>0</code>).</p>
+<p><img src="docs/images/cartela-108-numeros.png" alt="Cartela de 108 números do Sistema de Rifa em C" width="88%" /></p>
+
+<p><strong>Menu do administrador (<code>TelaADM1</code>):</strong> cadastro dos cinco prêmios e execução do sorteio dos vencedores.</p>
+<p><img src="docs/images/menu-administrador.png" alt="Menu do administrador do Sistema de Rifa em C" width="88%" /></p>
+
+<p><strong>Menu do usuário (<code>TelaLoginCadastro</code>):</strong> acesso a login e cadastro de compradores.</p>
+<p><img src="docs/images/menu-usuario.png" alt="Menu do usuário do Sistema de Rifa em C" width="88%" /></p>
+
+</details>
+
 > [!NOTE]
 > Todos os registros de usuários, prêmios e números da cartela residem apenas em memória RAM e são descartados ao encerrar o processo.
 
@@ -95,6 +113,7 @@ sistema-de-rifa-c/
 ├── bin/
 │   └── rifa.exe                               Executável compilado para Windows (30,5 KiB)
 ├── docs/
+│   ├── images/                                Capturas em 2x DPI das telas do console
 │   ├── arquitetura.md                         Arquitetura em memória e análise técnica do código
 │   ├── documentacao-projeto-integrador.docx   Documentação acadêmica original (UNIFACEAR, 2020)
 │   └── requisitos.md                          Requisitos, regras de negócio e rastreabilidade
